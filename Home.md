@@ -7,7 +7,10 @@ PassCheckR is an R-based password analysis tool that allows users to check the s
 
 To use PassCheckR, follow these simple steps:
 
-1. Clone or download the repository from GitHub.
+1. Clone or download the repository from GitHub. 
+```
+git clone https://github.com/whoami-anoint/PassCheckR
+```
 2. Open R and navigate to the project directory.
 3. Run the `passcheck.r` script.
 4. Enter your password when prompted.
