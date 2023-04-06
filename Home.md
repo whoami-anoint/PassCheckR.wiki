@@ -1,4 +1,4 @@
-# **PassCheckR ** 
+# PassCheckR 
 _**Password Analysis tool to check password strength using R programming language.**_
 
 PassCheckR is an R-based password analysis tool that allows users to check the strength of their passwords against a set of criteria that define a strong password. The tool is simple to use and provides an easy way to test the strength of any password.
